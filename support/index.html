@@ -52,6 +52,8 @@ try{let s;try{s=sessionStorage.getItem("vdl-boot");sessionStorage.setItem("vdl-b
   <p>The rate depends on the car. CAN cars (most 2008 and later) answer all the fast values in one request and give roughly 10 to 25 rows a second through a good adapter. Older protocols are much slower. A faster adapter such as an OBDLink helps.</p></details>
  <details><summary>Which GPS receivers work?</summary>
   <p>RaceBox Mini, Mini S and Micro (25 Hz), and Bluetooth GPS receivers that send NMEA over the Nordic UART service. With no external GPS connected, the app uses the iPhone's own GPS at about 1 Hz.</p></details>
+ <details><summary>Is there an Android version?</summary>
+  <p>Not in the Play Store yet. Until then, open the <a href="https://dynologger.turboloser.co/record/">web logger</a> in Chrome on your Android phone. It connects to Bluetooth LE OBD-II adapters, classic Bluetooth adapters (Chrome 137 or later), a RaceBox or NMEA GPS and a GoPro, or uses the phone's GPS, and saves the same <code>.csv</code> and <code>.gpx</code>. A web page can't record with the phone locked, so keep the screen on and the page open while you drive. It can't read the phone's barometer either, so the dyno uses the car's sensor or the weather for air pressure.</p></details>
  <details><summary>Does it work with Dragy?</summary>
   <p>Not directly, because Dragy's Bluetooth protocol isn't public. Export the run from the Dragy app and load its CSV into the Virtual Dyno's GPS box, which reads Dragy files.</p></details>
  <details><summary>How do I connect my GoPro?</summary>
