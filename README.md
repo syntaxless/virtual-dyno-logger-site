@@ -16,3 +16,8 @@ CSV and GPX (keep them in step with the app's `EngineLog.csv` and `GPX.document`
 `https://dyno.turboloser.co/#r=<deflated base64url JSON {v:1, csv, csvName, gpx, gpxName}>`, which the dyno's `openRun()` loads.
 dyno.turboloser.co/record/ forwards here. Its check is `tools/recorder.py` in syntaxless/virtual-dyno (simulated devices).
 Not yet tried on a real Android phone.
+
+Icons: `icons/` are the app's icon, which is the Virtual Dyno's (copied from syntaxless/virtual-dyno `icons/`, including the 512
+and maskable 512 the web logger's `record/manifest.webmanifest` uses so Chrome on Android can install it as "Dyno Logger").
+`og.png` (1200x630, the link preview for `/` and `/record/`) is the app icon beside "Dyno Logger" in VT323 on the site's green
+screen look, rendered once in a browser from a throwaway HTML card; redo it the same way if the look or name changes.
