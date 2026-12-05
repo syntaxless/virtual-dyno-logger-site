@@ -9,5 +9,10 @@ Support `https://dynologger.turboloser.co/support/`, Marketing `https://dynologg
 
 The app is live (2026-12-05): the `.store` element in `index.html` links to the listing,
 https://apps.apple.com/us/app/virtual-dyno-logger/id6836195189 . It is styled text, not Apple's badge artwork; to use the
-official badge, download it from Apple's marketing tools and wrap it in the same link. Android visitors are sent to the
-web logger at https://dynologger.turboloser.co/record/ (`record/index.html`, a redirect to https://dyno.turboloser.co/record/, where it lives so "Open in Virtual Dyno" can hand runs over on the same site) until there is a Play Store app.
+official badge, download it from Apple's marketing tools and wrap it in the same link. Android visitors use the Dyno Logger's web version, `record/index.html` (https://dynologger.turboloser.co/record/), until there
+is a Play Store app. It is self-contained (inline CSS and JS, the site's tokens, `/fonts/`), records ELM327 OBD-II adapters (Web
+Bluetooth or classic Bluetooth through Web Serial), a RaceBox or NMEA GPS, the phone's GPS and a GoPro, and writes the iPhone app's
+CSV and GPX (keep them in step with the app's `EngineLog.csv` and `GPX.document`). "Open in Virtual Dyno" opens
+`https://dyno.turboloser.co/#r=<deflated base64url JSON {v:1, csv, csvName, gpx, gpxName}>`, which the dyno's `openRun()` loads.
+dyno.turboloser.co/record/ forwards here. Its check is `tools/recorder.py` in syntaxless/virtual-dyno (simulated devices).
+Not yet tried on a real Android phone.
